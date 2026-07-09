@@ -1,0 +1,76 @@
+Poker Hand #AF1314277865: Hold'em No Limit ($0.05/$0.1) - 2026/07/09 00:56:21
+Table 'AFHBlue1' 4-max Seat #4 is the button
+Seat 2: 29e0ef98 ($1 in chips)
+Seat 3: 676a429c ($1 in chips)
+Seat 4: Hero ($1 in chips)
+29e0ef98: posts small blind $0.05
+676a429c: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to 29e0ef98 
+Dealt to 676a429c 
+Dealt to Hero [7s 8d]
+Hero: folds
+29e0ef98: raises $0.9 to $1 and is all-in
+676a429c: folds
+Uncalled bet ($0.9) returned to 29e0ef98
+*** SHOWDOWN ***
+29e0ef98 collected $0.2 from pot
+*** SUMMARY ***
+Total pot $0.2
+Seat 2: 29e0ef98 (small blind) collected ($0.2)
+Seat 3: 676a429c (big blind) folded before Flop
+Seat 4: Hero (button) folded before Flop (didn't bet)
+
+
+Poker Hand #AF1314277844: Hold'em No Limit ($0.05/$0.1) - 2026/07/09 00:55:58
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 2: 29e0ef98 ($1 in chips)
+Seat 3: 676a429c ($1 in chips)
+Seat 4: Hero ($1 in chips)
+Hero: posts small blind $0.05
+29e0ef98: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to 29e0ef98 
+Dealt to 676a429c 
+Dealt to Hero [7s 8h]
+676a429c: raises $0.9 to $1 and is all-in
+Hero: folds
+29e0ef98: calls $0.9 and is all-in
+676a429c: shows [4c Ks]
+29e0ef98: shows [9c 4h]
+*** FLOP *** [7h 8s Jd]
+*** TURN *** [7h 8s Jd] [5d]
+*** RIVER *** [7h 8s Jd 5d] [9d]
+*** SHOWDOWN ***
+29e0ef98 collected $2.05 from pot
+*** SUMMARY ***
+Total pot $2.05
+Board [7h 8s Jd 5d 9d]
+Seat 2: 29e0ef98 (big blind) showed [9c 4h] and won ($2.05) with a pair of Nines
+Seat 3: 676a429c (button) showed [4c Ks] and lost with King high
+Seat 4: Hero (small blind) folded before Flop
+
+
+Poker Hand #AF1314277839: Hold'em No Limit ($0.05/$0.1) - 2026/07/09 00:55:50
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 2: 29e0ef98 ($1 in chips)
+Seat 3: 676a429c ($1 in chips)
+Seat 4: Hero ($1 in chips)
+676a429c: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to 29e0ef98 
+Dealt to 676a429c 
+Dealt to Hero [8d 8h]
+29e0ef98: folds
+676a429c: folds
+Uncalled bet ($0.05) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 2: 29e0ef98 (button) folded before Flop (didn't bet)
+Seat 3: 676a429c (small blind) folded before Flop
+Seat 4: Hero (big blind) collected ($0.1)
+
+

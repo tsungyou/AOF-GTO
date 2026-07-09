@@ -1,0 +1,28 @@
+Poker Hand #AF1314300039: Hold'em No Limit ($0.05/$0.1) - 2026/07/09 01:01:31
+Table 'AFHBlue20' 4-max Seat #4 is the button
+Seat 1: c535ebb3 ($1 in chips)
+Seat 2: Hero ($1 in chips)
+Seat 3: 6b8f249c ($2.08 in chips)
+Seat 4: 8e578791 ($1 in chips)
+c535ebb3: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to c535ebb3 
+Dealt to Hero [3d 9s]
+Dealt to 6b8f249c 
+Dealt to 8e578791 
+6b8f249c: folds
+8e578791: folds
+c535ebb3: raises $0.9 to $1 and is all-in
+Hero: folds
+Uncalled bet ($0.9) returned to c535ebb3
+*** SHOWDOWN ***
+c535ebb3 collected $0.2 from pot
+*** SUMMARY ***
+Total pot $0.2
+Seat 1: c535ebb3 (small blind) collected ($0.2)
+Seat 2: Hero (big blind) folded before Flop
+Seat 3: 6b8f249c folded before Flop (didn't bet)
+Seat 4: 8e578791 (button) folded before Flop (didn't bet)
+
+

@@ -3,7 +3,7 @@ import re
 import os
 import numpy as np
 import json
-
+import matplotlib.pyplot as plt
 RANK_ORDER = {
     "A": 14,
     "K": 13,
