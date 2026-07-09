@@ -1,0 +1,2339 @@
+Poker Hand #AF1313963346: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:29:46
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e58d5cf4 ($1 in chips)
+Seat 3: 739def4b ($1 in chips)
+Seat 4: 376ed768 ($1 in chips)
+739def4b: posts small blind $0.05
+376ed768: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Kc 6c]
+Dealt to e58d5cf4 
+Dealt to 739def4b 
+Dealt to 376ed768 
+Hero: raises $0.9 to $1 and is all-in
+e58d5cf4: folds
+739def4b: folds
+376ed768: calls $0.9 and is all-in
+Hero: shows [Kc 6c]
+376ed768: shows [Ah Jh]
+*** FLOP *** [Tc Qd 5c]
+*** TURN *** [Tc Qd 5c] [6h]
+*** RIVER *** [Tc Qd 5c 6h] [9h]
+*** SHOWDOWN ***
+Hero collected $2.05 from pot
+*** SUMMARY ***
+Total pot $2.05
+Board [Tc Qd 5c 6h 9h]
+Seat 1: Hero showed [Kc 6c] and won ($2.05) with a pair of Sixes
+Seat 2: e58d5cf4 (button) folded before Flop (didn't bet)
+Seat 3: 739def4b (small blind) folded before Flop
+Seat 4: 376ed768 (big blind) showed [Ah Jh] and lost with Ace high
+
+
+Poker Hand #AF1313963334: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:29:30
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e58d5cf4 ($1 in chips)
+Seat 3: 739def4b ($1 in chips)
+e58d5cf4: posts small blind $0.05
+739def4b: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [7s Kh]
+Dealt to e58d5cf4 
+Dealt to 739def4b 
+Hero: raises $0.9 to $1 and is all-in
+e58d5cf4: folds
+739def4b: folds
+Uncalled bet ($0.9) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (button) collected ($0.25)
+Seat 2: e58d5cf4 (small blind) folded before Flop
+Seat 3: 739def4b (big blind) folded before Flop
+
+
+Poker Hand #AF1313963325: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:29:15
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e58d5cf4 ($1 in chips)
+Seat 3: 739def4b ($1 in chips)
+Hero: posts small blind $0.05
+e58d5cf4: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [5c 9h]
+Dealt to e58d5cf4 
+Dealt to 739def4b 
+739def4b: raises $0.9 to $1 and is all-in
+Hero: folds
+e58d5cf4: folds
+Uncalled bet ($0.9) returned to 739def4b
+*** SHOWDOWN ***
+739def4b collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (small blind) folded before Flop
+Seat 2: e58d5cf4 (big blind) folded before Flop
+Seat 3: 739def4b (button) collected ($0.25)
+
+
+Poker Hand #AF1313963308: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:28:42
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 3: 739def4b ($1 in chips)
+Seat 4: d0f0ca3c ($0.26 in chips)
+739def4b: posts small blind $0.05
+d0f0ca3c: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [6d As]
+Dealt to 739def4b 
+Dealt to d0f0ca3c 
+Hero: folds
+739def4b: raises $0.9 to $1 and is all-in
+d0f0ca3c: calls $0.16 and is all-in
+Uncalled bet ($0.74) returned to 739def4b
+739def4b: shows [Ac 6c]
+d0f0ca3c: shows [Qc 7h]
+*** FLOP *** [Th 3d 4c]
+*** TURN *** [Th 3d 4c] [2s]
+*** RIVER *** [Th 3d 4c 2s] [3h]
+*** SHOWDOWN ***
+739def4b collected $0.52 from pot
+*** SUMMARY ***
+Total pot $0.52
+Board [Th 3d 4c 2s 3h]
+Seat 1: Hero (button) folded before Flop (didn't bet)
+Seat 3: 739def4b (small blind) showed [Ac 6c] and won ($0.52) with a pair of Threes
+Seat 4: d0f0ca3c (big blind) showed [Qc 7h] and lost with a pair of Threes
+
+
+Poker Hand #AF1313963293: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:28:13
+Table 'AFHBlue1' 4-max Seat #4 is the button
+Seat 1: Hero ($1 in chips)
+Seat 3: 739def4b ($1 in chips)
+Seat 4: d0f0ca3c ($1 in chips)
+Hero: posts small blind $0.05
+739def4b: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [6d 5h]
+Dealt to 739def4b 
+Dealt to d0f0ca3c 
+d0f0ca3c: raises $0.9 to $1 and is all-in
+Hero: folds
+739def4b: calls $0.9 and is all-in
+d0f0ca3c: shows [5s 8s]
+739def4b: shows [Jh Qd]
+*** FLOP *** [Jd 3d As]
+*** TURN *** [Jd 3d As] [Jc]
+*** RIVER *** [Jd 3d As Jc] [8h]
+*** SHOWDOWN ***
+739def4b collected $2.05 from pot
+*** SUMMARY ***
+Total pot $2.05
+Board [Jd 3d As Jc 8h]
+Seat 1: Hero (small blind) folded before Flop
+Seat 3: 739def4b (big blind) showed [Jh Qd] and won ($2.05) with three of a kind, Jacks
+Seat 4: d0f0ca3c (button) showed [5s 8s] and lost with two pair, Jacks and Eights
+
+
+Poker Hand #AF1313963279: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:27:50
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 3: 739def4b ($1 in chips)
+Seat 4: d0f0ca3c ($1.53 in chips)
+d0f0ca3c: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Ah 4h]
+Dealt to 739def4b 
+Dealt to d0f0ca3c 
+739def4b: folds
+d0f0ca3c: raises $1.43 to $1.53 and is all-in
+Hero: calls $0.9 and is all-in
+Uncalled bet ($0.53) returned to d0f0ca3c
+d0f0ca3c: shows [9s Kd]
+Hero: shows [Ah 4h]
+*** FLOP *** [Th Qd Js]
+*** TURN *** [Th Qd Js] [Kc]
+*** RIVER *** [Th Qd Js Kc] [Kh]
+*** SHOWDOWN ***
+Hero collected $2 from pot
+*** SUMMARY ***
+Total pot $2
+Board [Th Qd Js Kc Kh]
+Seat 1: Hero (big blind) showed [Ah 4h] and won ($2) with a straight, Ace to Ten
+Seat 3: 739def4b (button) folded before Flop (didn't bet)
+Seat 4: d0f0ca3c (small blind) showed [9s Kd] and lost with a straight, King to Nine
+
+
+Poker Hand #AF1313963245: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:27:01
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: 739def4b ($1 in chips)
+Seat 4: d0f0ca3c ($2.71 in chips)
+e304c289: posts small blind $0.05
+739def4b: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [6d 4d]
+Dealt to e304c289 
+Dealt to 739def4b 
+Dealt to d0f0ca3c 
+d0f0ca3c: folds
+Hero: folds
+e304c289: folds
+Uncalled bet ($0.05) returned to 739def4b
+*** SHOWDOWN ***
+739def4b collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (button) folded before Flop (didn't bet)
+Seat 2: e304c289 (small blind) folded before Flop
+Seat 3: 739def4b (big blind) collected ($0.1)
+Seat 4: d0f0ca3c folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313963230: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:26:33
+Table 'AFHBlue1' 4-max Seat #4 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: 739def4b ($1 in chips)
+Seat 4: d0f0ca3c ($2.73 in chips)
+Hero: posts small blind $0.05
+e304c289: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Qh 8c]
+Dealt to e304c289 
+Dealt to 739def4b 
+Dealt to d0f0ca3c 
+739def4b: raises $0.9 to $1 and is all-in
+d0f0ca3c: folds
+Hero: calls $0.95 and is all-in
+e304c289: folds
+739def4b: shows [8s Qs]
+Hero: shows [Qh 8c]
+*** FLOP *** [9c 7s 4h]
+*** TURN *** [9c 7s 4h] [Jh]
+*** RIVER *** [9c 7s 4h Jh] [9d]
+*** SHOWDOWN ***
+Hero collected $1.05 from pot
+739def4b collected $1.05 from pot
+*** SUMMARY ***
+Total pot $2.1
+Board [9c 7s 4h Jh 9d]
+Seat 1: Hero (small blind) showed [Qh 8c] and won ($1.05) with a pair of Nines
+Seat 2: e304c289 (big blind) folded before Flop
+Seat 3: 739def4b showed [8s Qs] and won ($1.05) with a pair of Nines
+Seat 4: d0f0ca3c (button) folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313963221: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:26:17
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: 739def4b ($1 in chips)
+Seat 4: d0f0ca3c ($2.8 in chips)
+d0f0ca3c: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [2c 8d]
+Dealt to e304c289 
+Dealt to 739def4b 
+Dealt to d0f0ca3c 
+e304c289: folds
+739def4b: raises $0.9 to $1 and is all-in
+d0f0ca3c: folds
+Hero: folds
+Uncalled bet ($0.9) returned to 739def4b
+*** SHOWDOWN ***
+739def4b collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (big blind) folded before Flop
+Seat 2: e304c289 folded before Flop (didn't bet)
+Seat 3: 739def4b (button) collected ($0.25)
+Seat 4: d0f0ca3c (small blind) folded before Flop
+
+
+Poker Hand #AF1313963072: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:22:23
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: d0f0ca3c ($2.84 in chips)
+d0f0ca3c: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [2s 7s]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Dealt to d0f0ca3c 
+e304c289: folds
+f02d6b8d: raises $0.9 to $1 and is all-in
+d0f0ca3c: folds
+Hero: folds
+Uncalled bet ($0.9) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (big blind) folded before Flop
+Seat 2: e304c289 folded before Flop (didn't bet)
+Seat 3: f02d6b8d (button) collected ($0.25)
+Seat 4: d0f0ca3c (small blind) folded before Flop
+
+
+Poker Hand #AF1313963052: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:21:56
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: d0f0ca3c ($2.96 in chips)
+f02d6b8d: posts small blind $0.05
+d0f0ca3c: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [As Tc]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Dealt to d0f0ca3c 
+Hero: raises $0.9 to $1 and is all-in
+e304c289: folds
+f02d6b8d: calls $0.95 and is all-in
+d0f0ca3c: folds
+Hero: shows [As Tc]
+f02d6b8d: shows [4d 7d]
+*** FLOP *** [4h 9d 3h]
+*** TURN *** [4h 9d 3h] [Ad]
+*** RIVER *** [4h 9d 3h Ad] [5h]
+*** SHOWDOWN ***
+Hero collected $2.1 from pot
+*** SUMMARY ***
+Total pot $2.1
+Board [4h 9d 3h Ad 5h]
+Seat 1: Hero showed [As Tc] and won ($2.1) with a pair of Aces
+Seat 2: e304c289 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) showed [4d 7d] and lost with a pair of Fours
+Seat 4: d0f0ca3c (big blind) folded before Flop
+
+
+Poker Hand #AF1313963040: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:21:47
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: d0f0ca3c ($2.98 in chips)
+e304c289: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [3h 8s]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Dealt to d0f0ca3c 
+d0f0ca3c: folds
+Hero: folds
+e304c289: folds
+Uncalled bet ($0.05) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (button) folded before Flop (didn't bet)
+Seat 2: e304c289 (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) collected ($0.1)
+Seat 4: d0f0ca3c folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313963027: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:21:27
+Table 'AFHBlue1' 4-max Seat #4 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: d0f0ca3c ($1.85 in chips)
+Hero: posts small blind $0.05
+e304c289: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [7c Ts]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Dealt to d0f0ca3c 
+f02d6b8d: raises $0.9 to $1 and is all-in
+d0f0ca3c: raises $0.85 to $1.85 and is all-in
+Hero: folds
+e304c289: folds
+Uncalled bet ($0.85) returned to d0f0ca3c
+d0f0ca3c: shows [Jh Ah]
+f02d6b8d: shows [4h 6h]
+*** FLOP *** [9c 4d 2d]
+*** TURN *** [9c 4d 2d] [2s]
+*** RIVER *** [9c 4d 2d 2s] [As]
+*** SHOWDOWN ***
+d0f0ca3c collected $2.15 from pot
+*** SUMMARY ***
+Total pot $2.15
+Board [9c 4d 2d 2s As]
+Seat 1: Hero (small blind) folded before Flop
+Seat 2: e304c289 (big blind) folded before Flop
+Seat 3: f02d6b8d showed [4h 6h] and lost with two pair, Fours and Twos
+Seat 4: d0f0ca3c (button) showed [Jh Ah] and won ($2.15) with two pair, Aces and Twos
+
+
+Poker Hand #AF1313963021: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:21:21
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: d0f0ca3c ($1.92 in chips)
+d0f0ca3c: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Qh 6s]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Dealt to d0f0ca3c 
+e304c289: folds
+f02d6b8d: raises $0.9 to $1 and is all-in
+d0f0ca3c: folds
+Hero: folds
+Uncalled bet ($0.9) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (big blind) folded before Flop
+Seat 2: e304c289 folded before Flop (didn't bet)
+Seat 3: f02d6b8d (button) collected ($0.25)
+Seat 4: d0f0ca3c (small blind) folded before Flop
+
+
+Poker Hand #AF1313962999: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:20:53
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: d0f0ca3c ($2.94 in chips)
+f02d6b8d: posts small blind $0.05
+d0f0ca3c: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [5c 3c]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Dealt to d0f0ca3c 
+Hero: folds
+e304c289: folds
+f02d6b8d: raises $0.9 to $1 and is all-in
+d0f0ca3c: calls $0.9
+f02d6b8d: shows [Ac Qd]
+d0f0ca3c: shows [4c 4s]
+*** FLOP *** [5s Ad 6d]
+*** TURN *** [5s Ad 6d] [3h]
+*** RIVER *** [5s Ad 6d 3h] [Kh]
+*** SHOWDOWN ***
+f02d6b8d collected $2 from pot
+*** SUMMARY ***
+Total pot $2
+Board [5s Ad 6d 3h Kh]
+Seat 1: Hero folded before Flop (didn't bet)
+Seat 2: e304c289 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) showed [Ac Qd] and won ($2) with a pair of Aces
+Seat 4: d0f0ca3c (big blind) showed [4c 4s] and lost with a pair of Fours
+
+
+Poker Hand #AF1313962993: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:20:47
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: d0f0ca3c ($2.96 in chips)
+e304c289: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [2s 6d]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Dealt to d0f0ca3c 
+d0f0ca3c: folds
+Hero: folds
+e304c289: folds
+Uncalled bet ($0.05) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (button) folded before Flop (didn't bet)
+Seat 2: e304c289 (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) collected ($0.1)
+Seat 4: d0f0ca3c folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313962983: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:20:37
+Table 'AFHBlue1' 4-max Seat #4 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: d0f0ca3c ($2.98 in chips)
+Hero: posts small blind $0.05
+e304c289: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [4c Jd]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Dealt to d0f0ca3c 
+f02d6b8d: folds
+d0f0ca3c: folds
+Hero: folds
+Uncalled bet ($0.05) returned to e304c289
+*** SHOWDOWN ***
+e304c289 collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (small blind) folded before Flop
+Seat 2: e304c289 (big blind) collected ($0.1)
+Seat 3: f02d6b8d folded before Flop (didn't bet)
+Seat 4: d0f0ca3c (button) folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313962978: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:20:30
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: d0f0ca3c ($3.05 in chips)
+d0f0ca3c: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [6h 7c]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Dealt to d0f0ca3c 
+e304c289: folds
+f02d6b8d: raises $0.9 to $1 and is all-in
+d0f0ca3c: folds
+Hero: folds
+Uncalled bet ($0.9) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (big blind) folded before Flop
+Seat 2: e304c289 folded before Flop (didn't bet)
+Seat 3: f02d6b8d (button) collected ($0.25)
+Seat 4: d0f0ca3c (small blind) folded before Flop
+
+
+Poker Hand #AF1313962975: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:20:24
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: d0f0ca3c ($3.02 in chips)
+f02d6b8d: posts small blind $0.05
+d0f0ca3c: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [4c Tc]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Dealt to d0f0ca3c 
+Hero: folds
+e304c289: folds
+f02d6b8d: folds
+Uncalled bet ($0.05) returned to d0f0ca3c
+*** SHOWDOWN ***
+d0f0ca3c collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero folded before Flop (didn't bet)
+Seat 2: e304c289 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) folded before Flop
+Seat 4: d0f0ca3c (big blind) collected ($0.1)
+
+
+Poker Hand #AF1313962971: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:20:19
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: d0f0ca3c ($2.89 in chips)
+e304c289: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [4h 2h]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Dealt to d0f0ca3c 
+d0f0ca3c: raises $2.79 to $2.89 and is all-in
+Hero: folds
+e304c289: folds
+f02d6b8d: folds
+Uncalled bet ($2.79) returned to d0f0ca3c
+*** SHOWDOWN ***
+d0f0ca3c collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (button) folded before Flop (didn't bet)
+Seat 2: e304c289 (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) folded before Flop
+Seat 4: d0f0ca3c collected ($0.25)
+
+
+Poker Hand #AF1313962950: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:19:54
+Table 'AFHBlue1' 4-max Seat #4 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: d0f0ca3c ($2.91 in chips)
+Hero: posts small blind $0.05
+e304c289: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Ad 6d]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Dealt to d0f0ca3c 
+f02d6b8d: folds
+d0f0ca3c: folds
+Hero: raises $0.9 to $1 and is all-in
+e304c289: calls $0.9 and is all-in
+Hero: shows [Ad 6d]
+e304c289: shows [Jd Js]
+*** FLOP *** [2s 2h 3c]
+*** TURN *** [2s 2h 3c] [8h]
+*** RIVER *** [2s 2h 3c 8h] [3d]
+*** SHOWDOWN ***
+e304c289 collected $2 from pot
+*** SUMMARY ***
+Total pot $2
+Board [2s 2h 3c 8h 3d]
+Seat 1: Hero (small blind) showed [Ad 6d] and lost with two pair, Threes and Twos
+Seat 2: e304c289 (big blind) showed [Jd Js] and won ($2) with two pair, Jacks and Threes
+Seat 3: f02d6b8d folded before Flop (didn't bet)
+Seat 4: d0f0ca3c (button) folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313962947: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:19:48
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: d0f0ca3c ($2.98 in chips)
+d0f0ca3c: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [2d 9c]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Dealt to d0f0ca3c 
+e304c289: folds
+f02d6b8d: folds
+d0f0ca3c: folds
+Uncalled bet ($0.05) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (big blind) collected ($0.1)
+Seat 2: e304c289 folded before Flop (didn't bet)
+Seat 3: f02d6b8d (button) folded before Flop (didn't bet)
+Seat 4: d0f0ca3c (small blind) folded before Flop
+
+
+Poker Hand #AF1313962935: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:19:26
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: d0f0ca3c ($1 in chips)
+f02d6b8d: posts small blind $0.05
+d0f0ca3c: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Th Ac]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Dealt to d0f0ca3c 
+Hero: raises $0.9 to $1 and is all-in
+e304c289: folds
+f02d6b8d: calls $0.95 and is all-in
+d0f0ca3c: calls $0.9 and is all-in
+Hero: shows [Th Ac]
+f02d6b8d: shows [Js Jh]
+d0f0ca3c: shows [9c Qc]
+*** FLOP *** [8h 4c 6h]
+*** TURN *** [8h 4c 6h] [Qd]
+*** RIVER *** [8h 4c 6h Qd] [6c]
+*** SHOWDOWN ***
+d0f0ca3c collected $3 from pot
+*** SUMMARY ***
+Total pot $3
+Board [8h 4c 6h Qd 6c]
+Seat 1: Hero showed [Th Ac] and lost with a pair of Sixes
+Seat 2: e304c289 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) showed [Js Jh] and lost with two pair, Jacks and Sixes
+Seat 4: d0f0ca3c (big blind) showed [9c Qc] and won ($3) with two pair, Queens and Sixes
+
+
+Poker Hand #AF1313962917: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:18:55
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+e304c289: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [4c Jh]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Hero: folds
+e304c289: raises $0.9 to $1 and is all-in
+f02d6b8d: calls $0.9 and is all-in
+e304c289: shows [Kd As]
+f02d6b8d: shows [Qd Qc]
+*** FLOP *** [Jd 8d 6s]
+*** TURN *** [Jd 8d 6s] [5c]
+*** RIVER *** [Jd 8d 6s 5c] [Qs]
+*** SHOWDOWN ***
+f02d6b8d collected $2 from pot
+*** SUMMARY ***
+Total pot $2
+Board [Jd 8d 6s 5c Qs]
+Seat 1: Hero (button) folded before Flop (didn't bet)
+Seat 2: e304c289 (small blind) showed [Kd As] and lost with Ace high
+Seat 3: f02d6b8d (big blind) showed [Qd Qc] and won ($2) with three of a kind, Queens
+
+
+Poker Hand #AF1313962908: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:18:38
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Hero: posts small blind $0.05
+e304c289: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [5c 9d]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+f02d6b8d: raises $0.9 to $1 and is all-in
+Hero: folds
+e304c289: folds
+Uncalled bet ($0.9) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (small blind) folded before Flop
+Seat 2: e304c289 (big blind) folded before Flop
+Seat 3: f02d6b8d (button) collected ($0.25)
+
+
+Poker Hand #AF1313962902: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:18:30
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+f02d6b8d: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [5h 2s]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+e304c289: folds
+f02d6b8d: folds
+Uncalled bet ($0.05) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (big blind) collected ($0.1)
+Seat 2: e304c289 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) folded before Flop
+
+
+Poker Hand #AF1313962889: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:18:10
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+e304c289: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [As 3s]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Hero: raises $0.9 to $1 and is all-in
+e304c289: folds
+f02d6b8d: calls $0.9 and is all-in
+Hero: shows [As 3s]
+f02d6b8d: shows [Kd Qs]
+*** FLOP *** [Qd 8d Td]
+*** TURN *** [Qd 8d Td] [Ts]
+*** RIVER *** [Qd 8d Td Ts] [7d]
+*** SHOWDOWN ***
+f02d6b8d collected $2.05 from pot
+*** SUMMARY ***
+Total pot $2.05
+Board [Qd 8d Td Ts 7d]
+Seat 1: Hero (button) showed [As 3s] and lost with a pair of Tens
+Seat 2: e304c289 (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) showed [Kd Qs] and won ($2.05) with a flush King high
+
+
+Poker Hand #AF1313962886: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:18:05
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Hero: posts small blind $0.05
+e304c289: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [4c 5s]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+f02d6b8d: folds
+Hero: folds
+Uncalled bet ($0.05) returned to e304c289
+*** SHOWDOWN ***
+e304c289 collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (small blind) folded before Flop
+Seat 2: e304c289 (big blind) collected ($0.1)
+Seat 3: f02d6b8d (button) folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313962884: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:17:59
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+f02d6b8d: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Jh 7d]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+e304c289: folds
+f02d6b8d: folds
+Uncalled bet ($0.05) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (big blind) collected ($0.1)
+Seat 2: e304c289 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) folded before Flop
+
+
+Poker Hand #AF1313962878: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:17:49
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+e304c289: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [2s Jd]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Hero: folds
+e304c289: folds
+Uncalled bet ($0.05) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (button) folded before Flop (didn't bet)
+Seat 2: e304c289 (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) collected ($0.1)
+
+
+Poker Hand #AF1313962867: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:17:38
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Hero: posts small blind $0.05
+e304c289: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [3c Ad]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+f02d6b8d: folds
+Hero: raises $0.9 to $1 and is all-in
+e304c289: folds
+Uncalled bet ($0.9) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.2 from pot
+*** SUMMARY ***
+Total pot $0.2
+Seat 1: Hero (small blind) collected ($0.2)
+Seat 2: e304c289 (big blind) folded before Flop
+Seat 3: f02d6b8d (button) folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313962862: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:17:32
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+f02d6b8d: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [8s 2h]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+e304c289: folds
+f02d6b8d: folds
+Uncalled bet ($0.05) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (big blind) collected ($0.1)
+Seat 2: e304c289 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) folded before Flop
+
+
+Poker Hand #AF1313962847: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:17:07
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+e304c289: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Kd 8d]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Hero: raises $0.9 to $1 and is all-in
+e304c289: folds
+f02d6b8d: calls $0.9 and is all-in
+Hero: shows [Kd 8d]
+f02d6b8d: shows [6c Tc]
+*** FLOP *** [5d 8h 4c]
+*** TURN *** [5d 8h 4c] [4d]
+*** RIVER *** [5d 8h 4c 4d] [Ks]
+*** SHOWDOWN ***
+Hero collected $2.05 from pot
+*** SUMMARY ***
+Total pot $2.05
+Board [5d 8h 4c 4d Ks]
+Seat 1: Hero (button) showed [Kd 8d] and won ($2.05) with two pair, Kings and Eights
+Seat 2: e304c289 (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) showed [6c Tc] and lost with a pair of Fours
+
+
+Poker Hand #AF1313962837: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:16:47
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Hero: posts small blind $0.05
+e304c289: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Ks Qd]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+f02d6b8d: raises $0.9 to $1 and is all-in
+Hero: calls $0.95 and is all-in
+e304c289: folds
+f02d6b8d: shows [Ad 8c]
+Hero: shows [Ks Qd]
+*** FLOP *** [Jh Ac 6h]
+*** TURN *** [Jh Ac 6h] [Kh]
+*** RIVER *** [Jh Ac 6h Kh] [Ah]
+*** SHOWDOWN ***
+f02d6b8d collected $2.1 from pot
+*** SUMMARY ***
+Total pot $2.1
+Board [Jh Ac 6h Kh Ah]
+Seat 1: Hero (small blind) showed [Ks Qd] and lost with two pair, Aces and Kings
+Seat 2: e304c289 (big blind) folded before Flop
+Seat 3: f02d6b8d (button) showed [Ad 8c] and won ($2.1) with three of a kind, Aces
+
+
+Poker Hand #AF1313962833: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:16:38
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+f02d6b8d: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [8s Qc]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+e304c289: folds
+f02d6b8d: folds
+Uncalled bet ($0.05) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (big blind) collected ($0.1)
+Seat 2: e304c289 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) folded before Flop
+
+
+Poker Hand #AF1313962828: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:16:30
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+e304c289: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Ad Qs]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Hero: raises $0.9 to $1 and is all-in
+e304c289: folds
+f02d6b8d: folds
+Uncalled bet ($0.9) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (button) collected ($0.25)
+Seat 2: e304c289 (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) folded before Flop
+
+
+Poker Hand #AF1313962823: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:16:19
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Hero: posts small blind $0.05
+e304c289: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Th 4c]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+f02d6b8d: folds
+Hero: folds
+Uncalled bet ($0.05) returned to e304c289
+*** SHOWDOWN ***
+e304c289 collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (small blind) folded before Flop
+Seat 2: e304c289 (big blind) collected ($0.1)
+Seat 3: f02d6b8d (button) folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313962819: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:16:12
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+f02d6b8d: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [5s 8c]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+e304c289: folds
+f02d6b8d: folds
+Uncalled bet ($0.05) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (big blind) collected ($0.1)
+Seat 2: e304c289 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) folded before Flop
+
+
+Poker Hand #AF1313962812: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:16:01
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+e304c289: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [9h 3s]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Hero: folds
+e304c289: folds
+Uncalled bet ($0.05) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (button) folded before Flop (didn't bet)
+Seat 2: e304c289 (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) collected ($0.1)
+
+
+Poker Hand #AF1313962809: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:15:55
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Hero: posts small blind $0.05
+e304c289: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Ac Qh]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+f02d6b8d: folds
+Hero: raises $0.9 to $1 and is all-in
+e304c289: folds
+Uncalled bet ($0.9) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.2 from pot
+*** SUMMARY ***
+Total pot $0.2
+Seat 1: Hero (small blind) collected ($0.2)
+Seat 2: e304c289 (big blind) folded before Flop
+Seat 3: f02d6b8d (button) folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313962803: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:15:49
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+f02d6b8d: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Jh Ks]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+e304c289: folds
+f02d6b8d: folds
+Uncalled bet ($0.05) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (big blind) collected ($0.1)
+Seat 2: e304c289 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) folded before Flop
+
+
+Poker Hand #AF1313962800: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:15:43
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+e304c289: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [6c 4d]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Hero: folds
+e304c289: folds
+Uncalled bet ($0.05) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (button) folded before Flop (didn't bet)
+Seat 2: e304c289 (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) collected ($0.1)
+
+
+Poker Hand #AF1313962797: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:15:37
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Hero: posts small blind $0.05
+e304c289: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [3d Jc]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+f02d6b8d: folds
+Hero: folds
+Uncalled bet ($0.05) returned to e304c289
+*** SHOWDOWN ***
+e304c289 collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (small blind) folded before Flop
+Seat 2: e304c289 (big blind) collected ($0.1)
+Seat 3: f02d6b8d (button) folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313962791: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:15:28
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+f02d6b8d: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [5s Kd]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+e304c289: folds
+f02d6b8d: raises $0.9 to $1 and is all-in
+Hero: folds
+Uncalled bet ($0.9) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.2 from pot
+*** SUMMARY ***
+Total pot $0.2
+Seat 1: Hero (big blind) folded before Flop
+Seat 2: e304c289 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) collected ($0.2)
+
+
+Poker Hand #AF1313962785: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:15:17
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+e304c289: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [9c Th]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Hero: folds
+e304c289: folds
+Uncalled bet ($0.05) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (button) folded before Flop (didn't bet)
+Seat 2: e304c289 (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) collected ($0.1)
+
+
+Poker Hand #AF1313962779: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:15:07
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Hero: posts small blind $0.05
+e304c289: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Qs 9s]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+f02d6b8d: folds
+Hero: raises $0.9 to $1 and is all-in
+e304c289: folds
+Uncalled bet ($0.9) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.2 from pot
+*** SUMMARY ***
+Total pot $0.2
+Seat 1: Hero (small blind) collected ($0.2)
+Seat 2: e304c289 (big blind) folded before Flop
+Seat 3: f02d6b8d (button) folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313962773: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:15:00
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+f02d6b8d: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Jc 2s]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+e304c289: folds
+f02d6b8d: raises $0.9 to $1 and is all-in
+Hero: folds
+Uncalled bet ($0.9) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.2 from pot
+*** SUMMARY ***
+Total pot $0.2
+Seat 1: Hero (big blind) folded before Flop
+Seat 2: e304c289 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) collected ($0.2)
+
+
+Poker Hand #AF1313962757: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:14:37
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+e304c289: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [6h Kd]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Hero: raises $0.9 to $1 and is all-in
+e304c289: folds
+f02d6b8d: calls $0.9 and is all-in
+Hero: shows [6h Kd]
+f02d6b8d: shows [4d 5d]
+*** FLOP *** [Jd Qs Qh]
+*** TURN *** [Jd Qs Qh] [7h]
+*** RIVER *** [Jd Qs Qh 7h] [9c]
+*** SHOWDOWN ***
+Hero collected $2.05 from pot
+*** SUMMARY ***
+Total pot $2.05
+Board [Jd Qs Qh 7h 9c]
+Seat 1: Hero (button) showed [6h Kd] and won ($2.05) with a pair of Queens
+Seat 2: e304c289 (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) showed [4d 5d] and lost with a pair of Queens
+
+
+Poker Hand #AF1313962751: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:14:28
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Hero: posts small blind $0.05
+e304c289: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [5h 5s]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+f02d6b8d: folds
+Hero: raises $0.9 to $1 and is all-in
+e304c289: folds
+Uncalled bet ($0.9) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.2 from pot
+*** SUMMARY ***
+Total pot $0.2
+Seat 1: Hero (small blind) collected ($0.2)
+Seat 2: e304c289 (big blind) folded before Flop
+Seat 3: f02d6b8d (button) folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313962743: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:14:20
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+f02d6b8d: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [9h 3s]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+e304c289: folds
+f02d6b8d: folds
+Uncalled bet ($0.05) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (big blind) collected ($0.1)
+Seat 2: e304c289 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) folded before Flop
+
+
+Poker Hand #AF1313962734: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:14:09
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+e304c289: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [9d 5c]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Hero: folds
+e304c289: folds
+Uncalled bet ($0.05) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (button) folded before Flop (didn't bet)
+Seat 2: e304c289 (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) collected ($0.1)
+
+
+Poker Hand #AF1313962730: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:14:01
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Hero: posts small blind $0.05
+e304c289: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [9d 5c]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+f02d6b8d: raises $0.9 to $1 and is all-in
+Hero: folds
+e304c289: folds
+Uncalled bet ($0.9) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (small blind) folded before Flop
+Seat 2: e304c289 (big blind) folded before Flop
+Seat 3: f02d6b8d (button) collected ($0.25)
+
+
+Poker Hand #AF1313962724: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:13:54
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Hero: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [5d Jh]
+Dealt to f02d6b8d 
+Hero: folds
+Uncalled bet ($0.05) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) collected ($0.1)
+
+
+Poker Hand #AF1313962717: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:13:48
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7d60572a ($1 in chips)
+7d60572a: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [3d 6d]
+Dealt to f02d6b8d 
+Dealt to 7d60572a 
+f02d6b8d: folds
+7d60572a: folds
+Uncalled bet ($0.05) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (big blind) collected ($0.1)
+Seat 3: f02d6b8d (button) folded before Flop (didn't bet)
+Seat 4: 7d60572a (small blind) folded before Flop
+
+
+Poker Hand #AF1313962708: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:13:28
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($0.46 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7d60572a ($1 in chips)
+e304c289: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [3s Ad]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Dealt to 7d60572a 
+7d60572a: raises $0.9 to $1 and is all-in
+Hero: calls $1 and is all-in
+e304c289: calls $0.41 and is all-in
+f02d6b8d: calls $0.9 and is all-in
+7d60572a: shows [Jd 8h]
+Hero: shows [3s Ad]
+e304c289: shows [Qs Qh]
+f02d6b8d: shows [Ts Jh]
+*** FLOP *** [6h Ac 9s]
+*** TURN *** [6h Ac 9s] [9d]
+*** RIVER *** [6h Ac 9s 9d] [5c]
+*** SHOWDOWN ***
+Hero collected $1.84 from pot
+Hero collected $1.62 from pot
+*** SUMMARY ***
+Total pot $3.46
+Board [6h Ac 9s 9d 5c]
+Seat 1: Hero (button) showed [3s Ad] and won ($3.46) with two pair, Aces and Nines
+Seat 2: e304c289 (small blind) showed [Qs Qh] and lost with two pair, Queens and Nines
+Seat 3: f02d6b8d (big blind) showed [Ts Jh] and lost with a pair of Nines
+Seat 4: 7d60572a showed [Jd 8h] and lost with a pair of Nines
+
+
+Poker Hand #AF1313962695: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:13:04
+Table 'AFHBlue1' 4-max Seat #4 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: e304c289 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7d60572a ($1 in chips)
+Hero: posts small blind $0.05
+e304c289: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Kh Qs]
+Dealt to e304c289 
+Dealt to f02d6b8d 
+Dealt to 7d60572a 
+f02d6b8d: folds
+7d60572a: folds
+Hero: raises $0.9 to $1 and is all-in
+e304c289: calls $0.9 and is all-in
+Hero: shows [Kh Qs]
+e304c289: shows [8s Ac]
+*** FLOP *** [Td 6h 9c]
+*** TURN *** [Td 6h 9c] [Ks]
+*** RIVER *** [Td 6h 9c Ks] [5d]
+*** SHOWDOWN ***
+Hero collected $2 from pot
+*** SUMMARY ***
+Total pot $2
+Board [Td 6h 9c Ks 5d]
+Seat 1: Hero (small blind) showed [Kh Qs] and won ($2) with a pair of Kings
+Seat 2: e304c289 (big blind) showed [8s Ac] and lost with Ace high
+Seat 3: f02d6b8d folded before Flop (didn't bet)
+Seat 4: 7d60572a (button) folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313962688: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:12:54
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7d60572a ($1 in chips)
+7d60572a: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [4d 9h]
+Dealt to f02d6b8d 
+Dealt to 7d60572a 
+f02d6b8d: folds
+7d60572a: raises $0.9 to $1 and is all-in
+Hero: folds
+Uncalled bet ($0.9) returned to 7d60572a
+*** SHOWDOWN ***
+7d60572a collected $0.2 from pot
+*** SUMMARY ***
+Total pot $0.2
+Seat 1: Hero (big blind) folded before Flop
+Seat 3: f02d6b8d (button) folded before Flop (didn't bet)
+Seat 4: 7d60572a (small blind) collected ($0.2)
+
+
+Poker Hand #AF1313962682: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:12:44
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7d60572a ($1 in chips)
+f02d6b8d: posts small blind $0.05
+7d60572a: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Kh 4h]
+Dealt to f02d6b8d 
+Dealt to 7d60572a 
+Hero: raises $0.9 to $1 and is all-in
+f02d6b8d: folds
+7d60572a: folds
+Uncalled bet ($0.9) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (button) collected ($0.25)
+Seat 3: f02d6b8d (small blind) folded before Flop
+Seat 4: 7d60572a (big blind) folded before Flop
+
+
+Poker Hand #AF1313962675: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:12:28
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+f02d6b8d: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [6d Ks]
+Dealt to f02d6b8d 
+f02d6b8d: raises $0.9 to $1 and is all-in
+Hero: calls $0.9 and is all-in
+f02d6b8d: shows [2h As]
+Hero: shows [6d Ks]
+*** FLOP *** [5c 5d Jd]
+*** TURN *** [5c 5d Jd] [9s]
+*** RIVER *** [5c 5d Jd 9s] [9c]
+*** SHOWDOWN ***
+f02d6b8d collected $2 from pot
+*** SUMMARY ***
+Total pot $2
+Board [5c 5d Jd 9s 9c]
+Seat 1: Hero (big blind) showed [6d Ks] and lost with two pair, Nines and Fives
+Seat 3: f02d6b8d (small blind) showed [2h As] and won ($2) with two pair, Nines and Fives
+
+
+Poker Hand #AF1313962669: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:12:20
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Hero: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [5c 7h]
+Dealt to f02d6b8d 
+Hero: folds
+Uncalled bet ($0.05) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) collected ($0.1)
+
+
+Poker Hand #AF1313962665: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:12:10
+Table 'AFHBlue1' 4-max Seat #4 is the button
+Seat 1: Hero ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7f26e973 ($1 in chips)
+Hero: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [As Qh]
+Dealt to f02d6b8d 
+Dealt to 7f26e973 
+7f26e973: folds
+Hero: raises $0.9 to $1 and is all-in
+f02d6b8d: folds
+Uncalled bet ($0.9) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.2 from pot
+*** SUMMARY ***
+Total pot $0.2
+Seat 1: Hero (small blind) collected ($0.2)
+Seat 3: f02d6b8d (big blind) folded before Flop
+Seat 4: 7f26e973 (button) folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313962657: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:12:02
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7f26e973 ($1 in chips)
+7f26e973: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [8h Qc]
+Dealt to f02d6b8d 
+Dealt to 7f26e973 
+f02d6b8d: folds
+7f26e973: raises $0.9 to $1 and is all-in
+Hero: folds
+Uncalled bet ($0.9) returned to 7f26e973
+*** SHOWDOWN ***
+7f26e973 collected $0.2 from pot
+*** SUMMARY ***
+Total pot $0.2
+Seat 1: Hero (big blind) folded before Flop
+Seat 3: f02d6b8d (button) folded before Flop (didn't bet)
+Seat 4: 7f26e973 (small blind) collected ($0.2)
+
+
+Poker Hand #AF1313962654: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:11:52
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7f26e973 ($1 in chips)
+f02d6b8d: posts small blind $0.05
+7f26e973: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Jc Kc]
+Dealt to f02d6b8d 
+Dealt to 7f26e973 
+Hero: raises $0.9 to $1 and is all-in
+f02d6b8d: folds
+7f26e973: folds
+Uncalled bet ($0.9) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (button) collected ($0.25)
+Seat 3: f02d6b8d (small blind) folded before Flop
+Seat 4: 7f26e973 (big blind) folded before Flop
+
+
+Poker Hand #AF1313962643: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:11:31
+Table 'AFHBlue1' 4-max Seat #4 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7f26e973 ($1 in chips)
+Hero: posts small blind $0.05
+4cd2e1c6: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [2c 5d]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 7f26e973 
+f02d6b8d: raises $0.9 to $1 and is all-in
+7f26e973: calls $1 and is all-in
+Hero: folds
+4cd2e1c6: folds
+f02d6b8d: shows [4s 3s]
+7f26e973: shows [Tc Js]
+*** FLOP *** [Qd Ks 9h]
+*** TURN *** [Qd Ks 9h] [Kc]
+*** RIVER *** [Qd Ks 9h Kc] [Ts]
+*** SHOWDOWN ***
+7f26e973 collected $2.15 from pot
+*** SUMMARY ***
+Total pot $2.15
+Board [Qd Ks 9h Kc Ts]
+Seat 1: Hero (small blind) folded before Flop
+Seat 2: 4cd2e1c6 (big blind) folded before Flop
+Seat 3: f02d6b8d showed [4s 3s] and lost with a pair of Kings
+Seat 4: 7f26e973 (button) showed [Tc Js] and won ($2.15) with a straight, King to Nine
+
+
+Poker Hand #AF1313962632: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:11:10
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7f26e973 ($1 in chips)
+7f26e973: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [2s Ks]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 7f26e973 
+4cd2e1c6: folds
+f02d6b8d: folds
+7f26e973: raises $0.9 to $1 and is all-in
+Hero: calls $0.9 and is all-in
+7f26e973: shows [8s 8c]
+Hero: shows [2s Ks]
+*** FLOP *** [Jc 6c 9h]
+*** TURN *** [Jc 6c 9h] [3s]
+*** RIVER *** [Jc 6c 9h 3s] [Qh]
+*** SHOWDOWN ***
+7f26e973 collected $2 from pot
+*** SUMMARY ***
+Total pot $2
+Board [Jc 6c 9h 3s Qh]
+Seat 1: Hero (big blind) showed [2s Ks] and lost with King high
+Seat 2: 4cd2e1c6 folded before Flop (didn't bet)
+Seat 3: f02d6b8d (button) folded before Flop (didn't bet)
+Seat 4: 7f26e973 (small blind) showed [8s 8c] and won ($2) with a pair of Eights
+
+
+Poker Hand #AF1313962617: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:10:44
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7f26e973 ($1 in chips)
+f02d6b8d: posts small blind $0.05
+7f26e973: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [8h 6d]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 7f26e973 
+Hero: folds
+4cd2e1c6: raises $0.9 to $1 and is all-in
+f02d6b8d: folds
+7f26e973: calls $0.9 and is all-in
+4cd2e1c6: shows [Jc Qd]
+7f26e973: shows [7h Kd]
+*** FLOP *** [5s 9c Qh]
+*** TURN *** [5s 9c Qh] [Ah]
+*** RIVER *** [5s 9c Qh Ah] [4h]
+*** SHOWDOWN ***
+4cd2e1c6 collected $2.05 from pot
+*** SUMMARY ***
+Total pot $2.05
+Board [5s 9c Qh Ah 4h]
+Seat 1: Hero folded before Flop (didn't bet)
+Seat 2: 4cd2e1c6 (button) showed [Jc Qd] and won ($2.05) with a pair of Queens
+Seat 3: f02d6b8d (small blind) folded before Flop
+Seat 4: 7f26e973 (big blind) showed [7h Kd] and lost with Ace high
+
+
+Poker Hand #AF1313962605: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:10:21
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7f26e973 ($1 in chips)
+4cd2e1c6: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Qs As]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 7f26e973 
+7f26e973: folds
+Hero: raises $0.9 to $1 and is all-in
+4cd2e1c6: calls $0.95 and is all-in
+f02d6b8d: folds
+Hero: shows [Qs As]
+4cd2e1c6: shows [Td Ks]
+*** FLOP *** [8d 6c 5c]
+*** TURN *** [8d 6c 5c] [Jc]
+*** RIVER *** [8d 6c 5c Jc] [4c]
+*** SHOWDOWN ***
+Hero collected $2.1 from pot
+*** SUMMARY ***
+Total pot $2.1
+Board [8d 6c 5c Jc 4c]
+Seat 1: Hero (button) showed [Qs As] and won ($2.1) with Ace high
+Seat 2: 4cd2e1c6 (small blind) showed [Td Ks] and lost with King high
+Seat 3: f02d6b8d (big blind) folded before Flop
+Seat 4: 7f26e973 folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313962600: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:10:12
+Table 'AFHBlue1' 4-max Seat #4 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7f26e973 ($1 in chips)
+Hero: posts small blind $0.05
+4cd2e1c6: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Tc 6c]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 7f26e973 
+f02d6b8d: folds
+7f26e973: folds
+Hero: folds
+Uncalled bet ($0.05) returned to 4cd2e1c6
+*** SHOWDOWN ***
+4cd2e1c6 collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (small blind) folded before Flop
+Seat 2: 4cd2e1c6 (big blind) collected ($0.1)
+Seat 3: f02d6b8d folded before Flop (didn't bet)
+Seat 4: 7f26e973 (button) folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313962590: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:09:53
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7f26e973 ($1 in chips)
+7f26e973: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [2c Qd]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 7f26e973 
+4cd2e1c6: raises $0.9 to $1 and is all-in
+f02d6b8d: calls $1 and is all-in
+7f26e973: calls $0.95 and is all-in
+Hero: folds
+4cd2e1c6: shows [Th Ac]
+f02d6b8d: shows [Tc As]
+7f26e973: shows [Qh Qs]
+*** FLOP *** [Jd Kd Kc]
+*** TURN *** [Jd Kd Kc] [8s]
+*** RIVER *** [Jd Kd Kc 8s] [Jh]
+*** SHOWDOWN ***
+7f26e973 collected $3.1 from pot
+*** SUMMARY ***
+Total pot $3.1
+Board [Jd Kd Kc 8s Jh]
+Seat 1: Hero (big blind) folded before Flop
+Seat 2: 4cd2e1c6 showed [Th Ac] and lost with two pair, Kings and Jacks
+Seat 3: f02d6b8d (button) showed [Tc As] and lost with two pair, Kings and Jacks
+Seat 4: 7f26e973 (small blind) showed [Qh Qs] and won ($3.1) with two pair, Kings and Queens
+
+
+Poker Hand #AF1313962588: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:09:44
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7f26e973 ($1 in chips)
+f02d6b8d: posts small blind $0.05
+7f26e973: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [6s 9s]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 7f26e973 
+Hero: folds
+4cd2e1c6: folds
+f02d6b8d: folds
+Uncalled bet ($0.05) returned to 7f26e973
+*** SHOWDOWN ***
+7f26e973 collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero folded before Flop (didn't bet)
+Seat 2: 4cd2e1c6 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) folded before Flop
+Seat 4: 7f26e973 (big blind) collected ($0.1)
+
+
+Poker Hand #AF1313962584: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:09:35
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7f26e973 ($1 in chips)
+4cd2e1c6: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [2h 3d]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 7f26e973 
+7f26e973: folds
+Hero: folds
+4cd2e1c6: raises $0.9 to $1 and is all-in
+f02d6b8d: folds
+Uncalled bet ($0.9) returned to 4cd2e1c6
+*** SHOWDOWN ***
+4cd2e1c6 collected $0.2 from pot
+*** SUMMARY ***
+Total pot $0.2
+Seat 1: Hero (button) folded before Flop (didn't bet)
+Seat 2: 4cd2e1c6 (small blind) collected ($0.2)
+Seat 3: f02d6b8d (big blind) folded before Flop
+Seat 4: 7f26e973 folded before Flop (didn't bet)
+
+
+Poker Hand #AF1313962573: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:09:13
+Table 'AFHBlue1' 4-max Seat #4 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7f26e973 ($1 in chips)
+Hero: posts small blind $0.05
+4cd2e1c6: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Ts Jc]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 7f26e973 
+f02d6b8d: folds
+7f26e973: raises $0.9 to $1 and is all-in
+Hero: calls $0.95 and is all-in
+4cd2e1c6: calls $0.9 and is all-in
+7f26e973: shows [Ah Qs]
+Hero: shows [Ts Jc]
+4cd2e1c6: shows [6d As]
+*** FLOP *** [2h Jd Js]
+*** TURN *** [2h Jd Js] [9d]
+*** RIVER *** [2h Jd Js 9d] [4h]
+*** SHOWDOWN ***
+Hero collected $3 from pot
+*** SUMMARY ***
+Total pot $3
+Board [2h Jd Js 9d 4h]
+Seat 1: Hero (small blind) showed [Ts Jc] and won ($3) with three of a kind, Jacks
+Seat 2: 4cd2e1c6 (big blind) showed [6d As] and lost with a pair of Jacks
+Seat 3: f02d6b8d folded before Flop (didn't bet)
+Seat 4: 7f26e973 (button) showed [Ah Qs] and lost with a pair of Jacks
+
+
+Poker Hand #AF1313962557: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:08:45
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7f26e973 ($1 in chips)
+7f26e973: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [5c As]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 7f26e973 
+4cd2e1c6: folds
+f02d6b8d: raises $0.9 to $1 and is all-in
+7f26e973: calls $0.95 and is all-in
+Hero: calls $0.9 and is all-in
+f02d6b8d: shows [Ah Ts]
+7f26e973: shows [7d 4d]
+Hero: shows [5c As]
+*** FLOP *** [Kd 3h Kc]
+*** TURN *** [Kd 3h Kc] [Th]
+*** RIVER *** [Kd 3h Kc Th] [5h]
+*** SHOWDOWN ***
+f02d6b8d collected $3 from pot
+*** SUMMARY ***
+Total pot $3
+Board [Kd 3h Kc Th 5h]
+Seat 1: Hero (big blind) showed [5c As] and lost with two pair, Kings and Fives
+Seat 2: 4cd2e1c6 folded before Flop (didn't bet)
+Seat 3: f02d6b8d (button) showed [Ah Ts] and won ($3) with two pair, Kings and Tens
+Seat 4: 7f26e973 (small blind) showed [7d 4d] and lost with a pair of Kings
+
+
+Poker Hand #AF1313962547: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:08:18
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 7f26e973 ($1 in chips)
+f02d6b8d: posts small blind $0.05
+7f26e973: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [7s Ad]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 7f26e973 
+Hero: raises $0.9 to $1 and is all-in
+4cd2e1c6: folds
+f02d6b8d: folds
+7f26e973: calls $0.9 and is all-in
+Hero: shows [7s Ad]
+7f26e973: shows [Ts 8d]
+*** FLOP *** [2c As 8s]
+*** TURN *** [2c As 8s] [9d]
+*** RIVER *** [2c As 8s 9d] [3h]
+*** SHOWDOWN ***
+Hero collected $2.05 from pot
+*** SUMMARY ***
+Total pot $2.05
+Board [2c As 8s 9d 3h]
+Seat 1: Hero showed [7s Ad] and won ($2.05) with a pair of Aces
+Seat 2: 4cd2e1c6 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) folded before Flop
+Seat 4: 7f26e973 (big blind) showed [Ts 8d] and lost with a pair of Eights
+
+
+Poker Hand #AF1313962543: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:08:12
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+4cd2e1c6: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [8s Ks]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Hero: raises $0.9 to $1 and is all-in
+4cd2e1c6: folds
+f02d6b8d: folds
+Uncalled bet ($0.9) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (button) collected ($0.25)
+Seat 2: 4cd2e1c6 (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) folded before Flop
+
+
+Poker Hand #AF1313962534: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:07:51
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Hero: posts small blind $0.05
+4cd2e1c6: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Ts Tc]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+f02d6b8d: raises $0.9 to $1 and is all-in
+Hero: calls $0.95 and is all-in
+4cd2e1c6: calls $0.9 and is all-in
+f02d6b8d: shows [Td Qc]
+Hero: shows [Ts Tc]
+4cd2e1c6: shows [6h Ah]
+*** FLOP *** [3c Ac 2d]
+*** TURN *** [3c Ac 2d] [As]
+*** RIVER *** [3c Ac 2d As] [6s]
+*** SHOWDOWN ***
+4cd2e1c6 collected $3 from pot
+*** SUMMARY ***
+Total pot $3
+Board [3c Ac 2d As 6s]
+Seat 1: Hero (small blind) showed [Ts Tc] and lost with two pair, Aces and Tens
+Seat 2: 4cd2e1c6 (big blind) showed [6h Ah] and won ($3) with a full house, Aces full of Sixes
+Seat 3: f02d6b8d (button) showed [Td Qc] and lost with a pair of Aces
+
+
+Poker Hand #AF1313962530: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:07:41
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+f02d6b8d: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [8c 5d]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+4cd2e1c6: folds
+f02d6b8d: folds
+Uncalled bet ($0.05) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (big blind) collected ($0.1)
+Seat 2: 4cd2e1c6 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) folded before Flop
+
+
+Poker Hand #AF1313962505: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:06:53
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 4bbf25df ($1 in chips)
+f02d6b8d: posts small blind $0.05
+4bbf25df: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Jc 9h]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 4bbf25df 
+Hero: folds
+4cd2e1c6: folds
+f02d6b8d: raises $0.9 to $1 and is all-in
+4bbf25df: folds
+Uncalled bet ($0.9) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.2 from pot
+*** SUMMARY ***
+Total pot $0.2
+Seat 1: Hero folded before Flop (didn't bet)
+Seat 2: 4cd2e1c6 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) collected ($0.2)
+Seat 4: 4bbf25df (big blind) folded before Flop
+
+
+Poker Hand #AF1313962496: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:06:39
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 4bbf25df ($1 in chips)
+4cd2e1c6: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [5c Qc]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 4bbf25df 
+4bbf25df: raises $0.9 to $1 and is all-in
+Hero: folds
+4cd2e1c6: folds
+f02d6b8d: folds
+Uncalled bet ($0.9) returned to 4bbf25df
+*** SHOWDOWN ***
+4bbf25df collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (button) folded before Flop (didn't bet)
+Seat 2: 4cd2e1c6 (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) folded before Flop
+Seat 4: 4bbf25df collected ($0.25)
+
+
+Poker Hand #AF1313962485: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:06:15
+Table 'AFHBlue1' 4-max Seat #4 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 4bbf25df ($1 in chips)
+Hero: posts small blind $0.05
+4cd2e1c6: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [9h 8c]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 4bbf25df 
+f02d6b8d: folds
+4bbf25df: raises $0.9 to $1 and is all-in
+Hero: folds
+4cd2e1c6: folds
+Uncalled bet ($0.9) returned to 4bbf25df
+*** SHOWDOWN ***
+4bbf25df collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (small blind) folded before Flop
+Seat 2: 4cd2e1c6 (big blind) folded before Flop
+Seat 3: f02d6b8d folded before Flop (didn't bet)
+Seat 4: 4bbf25df (button) collected ($0.25)
+
+
+Poker Hand #AF1313962475: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:05:53
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 4bbf25df ($1 in chips)
+4bbf25df: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [8d 6h]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 4bbf25df 
+4cd2e1c6: raises $0.9 to $1 and is all-in
+f02d6b8d: folds
+4bbf25df: calls $0.95 and is all-in
+Hero: folds
+4cd2e1c6: shows [Ad 6d]
+4bbf25df: shows [Ts 7s]
+*** FLOP *** [Jd 7d Kh]
+*** TURN *** [Jd 7d Kh] [Kc]
+*** RIVER *** [Jd 7d Kh Kc] [Tc]
+*** SHOWDOWN ***
+4bbf25df collected $2.1 from pot
+*** SUMMARY ***
+Total pot $2.1
+Board [Jd 7d Kh Kc Tc]
+Seat 1: Hero (big blind) folded before Flop
+Seat 2: 4cd2e1c6 showed [Ad 6d] and lost with a pair of Kings
+Seat 3: f02d6b8d (button) folded before Flop (didn't bet)
+Seat 4: 4bbf25df (small blind) showed [Ts 7s] and won ($2.1) with two pair, Kings and Tens
+
+
+Poker Hand #AF1313962439: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:04:38
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 4bbf25df ($1 in chips)
+4bbf25df: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [9h 9c]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 4bbf25df 
+4cd2e1c6: raises $0.9 to $1 and is all-in
+f02d6b8d: folds
+4bbf25df: folds
+Hero: folds
+Uncalled bet ($0.9) returned to 4cd2e1c6
+*** SHOWDOWN ***
+4cd2e1c6 collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (big blind) folded before Flop
+Seat 2: 4cd2e1c6 collected ($0.25)
+Seat 3: f02d6b8d (button) folded before Flop (didn't bet)
+Seat 4: 4bbf25df (small blind) folded before Flop
+
+
+Poker Hand #AF1313962435: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:04:30
+Table 'AFHBlue1' 4-max Seat #2 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Seat 4: 4bbf25df ($1 in chips)
+f02d6b8d: posts small blind $0.05
+4bbf25df: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [6s Js]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Dealt to 4bbf25df 
+Hero: folds
+4cd2e1c6: folds
+f02d6b8d: folds
+Uncalled bet ($0.05) returned to 4bbf25df
+*** SHOWDOWN ***
+4bbf25df collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero folded before Flop (didn't bet)
+Seat 2: 4cd2e1c6 (button) folded before Flop (didn't bet)
+Seat 3: f02d6b8d (small blind) folded before Flop
+Seat 4: 4bbf25df (big blind) collected ($0.1)
+
+
+Poker Hand #AF1313962427: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:04:17
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+4cd2e1c6: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Qs Qd]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+Hero: raises $0.9 to $1 and is all-in
+4cd2e1c6: folds
+f02d6b8d: folds
+Uncalled bet ($0.9) returned to Hero
+*** SHOWDOWN ***
+Hero collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (button) collected ($0.25)
+Seat 2: 4cd2e1c6 (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) folded before Flop
+
+
+Poker Hand #AF1313962420: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:04:02
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 2: 4cd2e1c6 ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Hero: posts small blind $0.05
+4cd2e1c6: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [8c 6c]
+Dealt to 4cd2e1c6 
+Dealt to f02d6b8d 
+f02d6b8d: raises $0.9 to $1 and is all-in
+Hero: folds
+4cd2e1c6: folds
+Uncalled bet ($0.9) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.25 from pot
+*** SUMMARY ***
+Total pot $0.25
+Seat 1: Hero (small blind) folded before Flop
+Seat 2: 4cd2e1c6 (big blind) folded before Flop
+Seat 3: f02d6b8d (button) collected ($0.25)
+
+
+Poker Hand #AF1313962413: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:03:50
+Table 'AFHBlue1' 4-max Seat #1 is the button
+Seat 1: Hero ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+Hero: posts small blind $0.05
+f02d6b8d: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [Td 6d]
+Dealt to f02d6b8d 
+Hero: folds
+Uncalled bet ($0.05) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.1 from pot
+*** SUMMARY ***
+Total pot $0.1
+Seat 1: Hero (small blind) folded before Flop
+Seat 3: f02d6b8d (big blind) collected ($0.1)
+
+
+Poker Hand #AF1313962411: Hold'em No Limit ($0.05/$0.1) - 2026/07/08 10:03:46
+Table 'AFHBlue1' 4-max Seat #3 is the button
+Seat 1: Hero ($1 in chips)
+Seat 3: f02d6b8d ($1 in chips)
+f02d6b8d: posts small blind $0.05
+Hero: posts big blind $0.1
+*** HOLE CARDS ***
+Dealt to Hero [7h 4d]
+Dealt to f02d6b8d 
+f02d6b8d: raises $0.9 to $1 and is all-in
+Hero: folds
+Uncalled bet ($0.9) returned to f02d6b8d
+*** SHOWDOWN ***
+f02d6b8d collected $0.2 from pot
+*** SUMMARY ***
+Total pot $0.2
+Seat 1: Hero (big blind) folded before Flop
+Seat 3: f02d6b8d (small blind) collected ($0.2)
+
+
