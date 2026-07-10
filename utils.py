@@ -170,14 +170,23 @@ def parse_poker_hands(hand_history_list):
 
 # columns
 def profit(row, rake, all_in_size):
-    if row['勝負'] == "棄牌" and row['位置'] == "Big Blind":
-        profit = -rake-0.1
-    elif row['勝負'] == "棄牌" and row['位置'] == "Small Blind":
-        profit = -rake-0.05
-    elif row['勝負'] == "贏" and row['結果'] is not None:
+    if row['勝負'] == "棄牌":
+        if row['位置'] == "big blind":
+            profit = -rake-0.1
+        elif row['位置'] == "small blind":
+            profit = -rake-0.05
+        else:
+            profit = -rake
+    elif row['勝負'] == "贏":
         outcome_str = row['結果']
-        # 贏 ((small blind) collected ($0.2)), get numbers after $
         profit = float(re.findall(r"\$(\d+\.?\d*)", outcome_str)[0]) - rake
+        
+        # 贏 ((small blind) collected ($0.2)), get numbers after $
+        if row['對手牌型'] is not None:
+            profit -= all_in_size
+        else:
+            # every other else folded
+            profit -= 0
     else:
         profit = -rake-all_in_size
     return profit
